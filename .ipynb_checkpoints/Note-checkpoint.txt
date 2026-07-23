@@ -1,0 +1,7 @@
+python library for AI
+Numpy - for numerical operation
+Pandas - Data handling
+matplotlib - for visualization using graph
+scikit - machine learning
+TensorFlow - Deep learning framework
+Hugging Face and LLM: PLATFORM FOR LANGUAGE MODEL

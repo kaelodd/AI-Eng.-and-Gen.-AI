@@ -1,0 +1,587 @@
+"table_schema";"table_name";"ordinal_position";"column_name";"data_type";"character_maximum_length";"numeric_precision";"numeric_scale";"is_nullable"
+dm_erap;contract_payment;1;contract_number;character varying;30;;;NO
+dm_erap;contract_payment;2;payment_mean_id;bigint;;64;0;YES
+dm_erap;lqt_customers;1;id;character varying;10;;;NO
+dm_erap;lqt_customers;2;salutation;character varying;10;;;YES
+dm_erap;lqt_customers;3;title;character varying;10;;;YES
+dm_erap;lqt_customers;4;surname;character varying;255;;;YES
+dm_erap;lqt_customers;5;firstname;character varying;255;;;YES
+dm_erap;lqt_customers;6;street;character varying;255;;;YES
+dm_erap;lqt_customers;7;housenumber;character varying;255;;;YES
+dm_erap;lqt_customers;8;city;character varying;255;;;YES
+dm_erap;lqt_customers;9;zip;character varying;255;;;YES
+dm_erap;lqt_customers;10;dateofbirth;date;;;;YES
+dm_erap;lqt_customers;11;emailbusiness;character varying;255;;;YES
+dm_erap;lqt_customers;12;emailprivate;character varying;255;;;YES
+dm_erap;lqt_customers;13;phonemobileunified;character varying;255;;;YES
+dm_erap;lqt_customers;14;phonebusinessunified;character varying;255;;;YES
+dm_erap;usage;1;dateusage;character varying;;;;YES
+dm_erap;usage;2;networkentityid;character varying;;;;YES
+dm_erap;usage;3;status;character varying;;;;YES
+dm_erap;usage;4;type;character varying;;;;YES
+dm_erap;usage;5;force_meter_reading;character varying;;;;YES
+dm_erap;usage;6;origin;character varying;;;;YES
+dm_erap;usage;7;meter_number;character varying;100;;;YES
+dm_erap;usage;8;reading_type;character varying;;;;YES
+dm_erap;usage;9;amount;numeric;;;;YES
+dm_erap;usage;10;estimated_annual_consumption;numeric;;;;YES
+dm_erap;usage;11;id;bigint;;64;0;NO
+dm_erap;users;1;id;integer;;32;0;NO
+dm_erap;users;2;created_at;timestamp without time zone;;;;YES
+dm_erap;users;3;username;character varying;50;;;NO
+dm_erap;users;4;hashed_password;character varying;255;;;YES
+lqt;billing_account;1;ouid;bigint;;64;0;NO
+lqt;billing_account;2;datetimecreate;timestamp with time zone;;;;YES
+lqt;billing_account;3;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;billing_account;4;enddatetime;timestamp with time zone;;;;YES
+lqt;billing_account;5;startdatetime;timestamp with time zone;;;;YES
+lqt;billing_account;6;billformat;character varying;;;;YES
+lqt;billing_account;7;billpresentationmedia;character varying;;;;YES
+lqt;billing_account;8;currencycode;character varying;;;;YES
+lqt;billing_account;9;customerouid;bigint;;64;0;YES
+lqt;billing_account;10;name;character varying;;;;YES
+lqt;billing_account;11;paymentmeanouid;bigint;;64;0;YES
+lqt;billing_account;12;ratingtype;character varying;;;;YES
+lqt;billing_account;13;state;character varying;;;;YES
+lqt;billing_account;14;billingcyclespecification_ouid;bigint;;64;0;YES
+lqt;billing_account;15;billtype;character varying;;;;YES
+lqt;billing_account;16;characteristics;json;;;;YES
+lqt;billing_account;17;lockpaymentcreditenddatetime;timestamp with time zone;;;;YES
+lqt;billing_account;18;lockpaymentdebitenddatetime;timestamp with time zone;;;;YES
+lqt;billing_account;19;lockbillenddatetime;timestamp with time zone;;;;YES
+lqt;billing_account;20;balance;integer;;32;0;YES
+lqt;billing_account_balance;1;ouid;bigint;;64;0;NO
+lqt;billing_account_balance;2;datetimecreate;timestamp with time zone;;;;YES
+lqt;billing_account_balance;3;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;billing_account_balance;4;enddatetime;timestamp with time zone;;;;YES
+lqt;billing_account_balance;5;startdatetime;timestamp with time zone;;;;YES
+lqt;billing_account_balance;6;amount;integer;;32;0;YES
+lqt;billing_account_balance;7;billingaccountouid;bigint;;64;0;YES
+lqt;billing_account_balance;8;paymentmeanouid;bigint;;64;0;YES
+lqt;billing_account_balance;9;settlementnoteadviceouid;bigint;;64;0;YES
+lqt;billing_account_balance;10;status;character varying;;;;YES
+lqt;billing_account_balance;11;transactionid;character varying;;;;YES
+lqt;billing_account_balance;12;type;character varying;;;;YES
+lqt;billing_account_balance;13;accountingid;character varying;;;;YES
+lqt;billing_account_balance;14;aggregateid;character varying;;;;YES
+lqt;billing_account_balance;15;openamount;integer;;32;0;YES
+lqt;billing_account_balance;16;clearamount;integer;;32;0;YES
+lqt;billing_account_balance;17;accountbalance;integer;;32;0;YES
+lqt;billing_account_balance;18;letteringdate;timestamp with time zone;;;;YES
+lqt;billing_account_balance;19;paymentplanouid;bigint;;64;0;YES
+lqt;billing_account_balance;20;effectivedate;timestamp with time zone;;;;YES
+lqt;billing_account_balance;21;characteristics;json;;;;YES
+lqt;bookings;1;ouid;bigint;;64;0;NO
+lqt;bookings;2;datetimecreate;timestamp with time zone;;;;YES
+lqt;bookings;3;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;bookings;4;amount;integer;;32;0;YES
+lqt;bookings;5;paymentmeanouid;bigint;;64;0;YES
+lqt;bookings;6;status;character varying;;;;YES
+lqt;bookings;7;transactionid;character varying;;;;YES
+lqt;bookings;8;type;character varying;;;;YES
+lqt;bookings;9;letteringdate;timestamp with time zone;;;;YES
+lqt;bookings;10;topic;text;;;;YES
+lqt;bookings;11;bills;ARRAY;;;;YES
+lqt;bookings;12;billingaccountouid;bigint;;64;0;YES
+lqt;bookings;13;customer_id;character varying;;;;YES
+lqt;bookings;14;billing_account_name;character varying;;;;YES
+lqt;hints;1;id;integer;;32;0;NO
+lqt;hints;2;created_at;timestamp with time zone;;;;YES
+lqt;hints;3;agent_id;character varying;;;;YES
+lqt;hints;4;agent_email;character varying;;;;YES
+lqt;hints;5;topic;character varying;;;;YES
+lqt;hints;6;message;character varying;;;;YES
+lqt;hints;7;important;boolean;;;;YES
+lqt;hints;8;customer_id;character varying;;;;YES
+lqt;hints;9;contract_id;character varying;;;;YES
+lqt;hints;10;mba_id;character varying;;;;YES
+lqt;hints;11;import_id;character varying;;;;YES
+lqt;hints;12;imported_at;timestamp with time zone;;;;YES
+lqt;hints;13;import_customer_id;character varying;;;;YES
+lqt;hints;14;import_contract_id;character varying;;;;YES
+lqt;hints;15;import_mba_id;character varying;;;;YES
+lqt;hints;16;edited_at;timestamp with time zone;;;;YES
+lqt;hints;17;edited_agent_id;character varying;;;;YES
+lqt;hints;18;deleted_at;timestamp with time zone;;;;YES
+lqt;hints;19;deleted_agent_id;character varying;;;;YES
+lqt;hints;20;parent_hint_id;integer;;32;0;YES
+lqt;login;1;ouid;bigint;;64;0;YES
+lqt;login;2;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;login;3;alias;character varying;;;;YES
+lqt;login;4;roles;character varying;;;;YES
+lqt;login;5;customerouid;bigint;;64;0;YES
+lqt;login;6;disabled;character varying;;;;YES
+lqt;login;7;email;character varying;;;;YES
+lqt;login;8;externalid;character varying;;;;YES
+lqt;login;9;customerpreference_ouid;bigint;;64;0;YES
+lqt;login;10;datetimelastpassword;timestamp with time zone;;;;YES
+lqt;login;11;datetimelastconnection;timestamp with time zone;;;;YES
+lqt;login;12;expirationdatetime;timestamp with time zone;;;;YES
+lqt;login;13;failedloginattempt;integer;;32;0;YES
+lqt;login;14;authorizedchannels;character varying;;;;YES
+lqt;login;15;partyouid;bigint;;64;0;YES
+lqt;login;16;datetimeinvalidatealltoken;timestamp without time zone;;;;YES
+lqt;network_entity_exchange;1;ouid;bigint;;64;0;YES
+lqt;network_entity_exchange;2;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;network_entity_exchange;3;action;character varying;;;;YES
+lqt;network_entity_exchange;4;externalid;character varying;;;;YES
+lqt;network_entity_exchange;5;characteristics;json;;;;YES
+lqt;network_entity_exchange;6;networkentityid;character varying;;;;YES
+lqt;network_entity_exchange;7;startdatetime;timestamp with time zone;;;;YES
+lqt;network_entity_exchange;8;status;character varying;;;;YES
+lqt;network_entity_exchange;9;type;character varying;;;;YES
+lqt;notification;1;ouid;bigint;;64;0;YES
+lqt;notification;2;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;notification;3;customerouid;bigint;;64;0;YES
+lqt;notification;4;dateackweb;timestamp with time zone;;;;YES
+lqt;notification;5;datesendaddedmedia;timestamp with time zone;;;;YES
+lqt;notification;6;datesendcase;timestamp with time zone;;;;YES
+lqt;notification;7;datesendemail;timestamp with time zone;;;;YES
+lqt;notification;8;datesendprint;timestamp with time zone;;;;YES
+lqt;notification;9;datesendpush;timestamp with time zone;;;;YES
+lqt;notification;10;datesendsms;timestamp with time zone;;;;YES
+lqt;notification;11;datesendtimeline;timestamp with time zone;;;;YES
+lqt;notification;12;datesendweb;timestamp with time zone;;;;YES
+lqt;notification;13;jsonparameters;json;;;;YES
+lqt;notification;14;notificationdate;timestamp with time zone;;;;YES
+lqt;notification;15;statusaddedmedia;integer;;32;0;YES
+lqt;notification;16;statuscase;integer;;32;0;YES
+lqt;notification;17;statusemail;integer;;32;0;YES
+lqt;notification;18;statusprint;integer;;32;0;YES
+lqt;notification;19;statuspush;integer;;32;0;YES
+lqt;notification;20;statussms;integer;;32;0;YES
+lqt;notification;21;statustimeline;integer;;32;0;YES
+lqt;notification;22;statusweb;integer;;32;0;YES
+lqt;notification;23;type;character varying;;;;YES
+lqt;notification;24;iscustomervisible;boolean;;;;YES
+lqt;notification;25;statusrules;integer;;32;0;YES
+lqt;notification;26;datesendrules;timestamp with time zone;;;;YES
+lqt;notification;27;status;smallint;;16;0;YES
+lqt;oibl_tripica;1;applied_billing_charge_ouid;text;;;;YES
+lqt;oibl_tripica;2;billing_account_ouid;text;;;;YES
+lqt;oibl_tripica;3;login_ouid;text;;;;YES
+lqt;oibl_tripica;4;billing_account_balance_ouid;text;;;;YES
+lqt;oibl_tripica;5;tax_item_ouid;text;;;;YES
+lqt;oibl_tripica;6;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;oibl_tripica;7;cba;character varying;;;;YES
+lqt;oibl_tripica;8;mba;character varying;;;;YES
+lqt;oibl_tripica;9;customer_id;character varying;;;;YES
+lqt;oibl_tripica;10;date_created;date;;;;YES
+lqt;oibl_tripica;11;transaction_id;character varying;;;;YES
+lqt;oibl_tripica;12;glid;character varying;;;;YES
+lqt;oibl_tripica;13;analyticaxis;character varying;;;;YES
+lqt;oibl_tripica;14;bill_id;character varying;;;;YES
+lqt;oibl_tripica;15;due_date;date;;;;YES
+lqt;oibl_tripica;16;balance_date;date;;;;YES
+lqt;oibl_tripica;17;write_off_date;date;;;;YES
+lqt;oibl_tripica;18;write_off_reason;text;;;;YES
+lqt;oibl_tripica;19;write_off_note;character varying;;;;YES
+lqt;oibl_tripica;20;dunning_lock_until;date;;;;YES
+lqt;oibl_tripica;21;dunning_lock_reason;text;;;;YES
+lqt;oibl_tripica;22;dunning_status;text;;;;YES
+lqt;oibl_tripica;23;dunning_scenario;character varying;;;;YES
+lqt;oibl_tripica;24;dunning_level;integer;;32;0;YES
+lqt;oibl_tripica;25;amount_net;numeric;;;;YES
+lqt;oibl_tripica;26;amount_gross;numeric;;;;YES
+lqt;oibl_tripica;27;amount_vat;numeric;;;;YES
+lqt;oibl_tripica;28;amount_energy_tax;numeric;;;;YES
+lqt;oibl_tripica;29;aggregate_id;character varying;;;;YES
+lqt;oibl_tripica;30;accounting_id;character varying;;;;YES
+lqt;oibl_tripica;31;booking_execution_id;integer;;32;0;YES
+lqt;oibl_tripica;32;booking_created_at;date;;;;YES
+lqt;oibl_tripica;33;booking_date;date;;;;YES
+lqt;oibl_tripica;34;booking_order_number;text;;;;YES
+lqt;oibl_tripica;35;booking_tax_code;text;;;;YES
+lqt;oibl_tripica;36;booking_mainledger_account;text;;;;YES
+lqt;oibl_tripica;37;booking_reference_document_number;text;;;;YES
+lqt;oibl_tripica;38;booking_debit_amount;numeric;;20;2;YES
+lqt;oibl_tripica;39;booking_credit_amount;numeric;;20;2;YES
+lqt;oibl_tripica;40;booking_amount_indicator;text;;;;YES
+lqt;oibl_tripica;41;migration_flag;text;;;;YES
+lqt;payment_means;1;ouid;bigint;;64;0;NO
+lqt;payment_means;2;datetimelastmodif;timestamp with time zone;;;;YES
+lqt;payment_means;3;enddatetime;timestamp with time zone;;;;YES
+lqt;payment_means;4;startdatetime;timestamp with time zone;;;;YES
+lqt;payment_means;5;functionalid;text;;;;YES
+lqt;payment_means;6;name;text;;;;YES
+lqt;payment_means;7;type;text;;;;YES
+lqt;payment_means;8;authorizedtransactiontype;text;;;;YES
+lqt;payment_means;9;customer_id;text;;;;YES
+lqt;payment_means;10;holder;text;;;;YES
+lqt;payment_means;11;bankName;text;;;;YES
+lqt;payment_means;12;iban;text;;;;YES
+lqt;payment_means;13;bic;text;;;;YES
+lqt;payment_means;14;street;text;;;;YES
+lqt;payment_means;15;city;text;;;;YES
+lqt;payment_means;16;postCode;text;;;;YES
+lqt;payment_means;17;country;text;;;;YES
+lqt;payment_means;18;mandateSignDate;text;;;;YES
+lqt;payment_means;19;mandateId;text;;;;YES
+lqt;payment_means;20;status;boolean;;;;YES
+lqt;rechnungen;1;id;uuid;;;;YES
+lqt;rechnungen;2;created_at;timestamp with time zone;;;;YES
+lqt;rechnungen;3;updated_at;timestamp with time zone;;;;YES
+lqt;rechnungen;4;pruefidentifikator;character varying;;;;YES
+lqt;rechnungen;5;sparte;character varying;;;;YES
+lqt;rechnungen;6;duplikat;boolean;;;;YES
+lqt;rechnungen;7;rechnungsnummer;character varying;;;;YES
+lqt;rechnungen;8;rechnungsdatum;timestamp with time zone;;;;YES
+lqt;rechnungen;9;referenz_rechnung;character varying;;;;YES
+lqt;rechnungen;10;referenz_dokument;character varying;;;;YES
+lqt;rechnungen;11;marktlokation_id;character varying;;;;YES
+lqt;rechnungen;12;meter_id;character varying;;;;YES
+lqt;rechnungen;13;sender_mpid;character varying;;;;YES
+lqt;rechnungen;14;sender_code;character varying;;;;YES
+lqt;rechnungen;15;empfaenger_mpid;character varying;;;;YES
+lqt;rechnungen;16;empfaenger_code;character varying;;;;YES
+lqt;rechnungen;17;faelligkeitsdatum;timestamp with time zone;;;;YES
+lqt;rechnungen;18;storno;boolean;;;;YES
+lqt;rechnungen;19;selbstausgestellt;boolean;;;;YES
+lqt;rechnungen;20;rechnungstyp;character varying;;;;YES
+lqt;rechnungen;21;perioden_beginn;timestamp with time zone;;;;YES
+lqt;rechnungen;22;perioden_ende;timestamp with time zone;;;;YES
+lqt;rechnungen;23;bilanzierung_start;timestamp with time zone;;;;YES
+lqt;rechnungen;24;belieferung_ende;timestamp with time zone;;;;YES
+lqt;rechnungen;25;gesamtbrutto_betrag;numeric;;;;YES
+lqt;rechnungen;26;vorausbezahlt_betrag;numeric;;;;YES
+lqt;rechnungen;27;zuzahlen_betrag;numeric;;;;YES
+lqt;rechnungen;28;gemeinderabatt_betrag;numeric;;;;YES
+lqt;rechnungen;29;waehrung;character varying;;;;YES
+lqt;rechnungen;30;reverse_charge;boolean;;;;YES
+lqt;rechnungen;31;status;character varying;;;;YES
+lqt;rechnungen;32;netznutzung_ende;timestamp with time zone;;;;YES
+lqt;rechnungen;33;datenaustausch_referenz;character varying;;;;YES
+lqt;rechnungen;34;rechnungsdatumoriginal;timestamp with time zone;;;;YES
+lqt;rechnungen;35;migriert;boolean;;;;YES
+lqt;rechnungen;36;ausfuehrungsdatum;timestamp with time zone;;;;YES
+lqt;rechnungen;37;was_accepted;boolean;;;;YES
+lqt;rechnungen;38;vertrag_start;timestamp with time zone;;;;YES
+lqt;rechnungen;39;vertrag_ende;timestamp with time zone;;;;YES
+lqt;rechnungen;40;preise_des_netzbetreibers;character varying;;;;YES
+lqt;rechnungen_positionen;1;id;uuid;;;;YES
+lqt;rechnungen_positionen;2;created_at;timestamp with time zone;;;;YES
+lqt;rechnungen_positionen;3;updated_at;timestamp with time zone;;;;YES
+lqt;rechnungen_positionen;4;rechnung_id;uuid;;;;YES
+lqt;rechnungen_positionen;5;positionsnummer;smallint;;16;0;YES
+lqt;rechnungen_positionen;6;lieferung_von;timestamp with time zone;;;;YES
+lqt;rechnungen_positionen;7;lieferung_bis;timestamp with time zone;;;;YES
+lqt;rechnungen_positionen;8;positions_text;text;;;;YES
+lqt;rechnungen_positionen;9;zeiteinheit;character varying;;;;YES
+lqt;rechnungen_positionen;10;artikelnummer;character varying;;;;YES
+lqt;rechnungen_positionen;11;menge_wert;numeric;;;;YES
+lqt;rechnungen_positionen;12;menge_einheit;character varying;;;;YES
+lqt;rechnungen_positionen;13;zeitmenge_wert;numeric;;;;YES
+lqt;rechnungen_positionen;14;zeitmenge_einheit;character varying;;;;YES
+lqt;rechnungen_positionen;15;einzelpreis;numeric;;;;YES
+lqt;rechnungen_positionen;16;teilsumme_netto;numeric;;;;YES
+lqt;rechnungen_positionen;17;steuer_steuerkennzeichen;character varying;;;;YES
+lqt;rechnungen_positionen;18;steuer_basiswert;numeric;;;;YES
+lqt;rechnungen_positionen;19;steuer_steuerwert;numeric;;;;YES
+lqt;rechnungen_positionen;20;artikel_id;character varying;;;;YES
+lqt;rechnungen_positionen;21;gesamtzuabschlagsbetrag;numeric;;;;YES
+lqt;rechnungen_positionen;22;ausfuehrungsdatum;timestamp with time zone;;;;YES
+lqt;sdc_bills;1;sdc_uuid;uuid;;;;NO
+lqt;sdc_bills;2;sdc_line_id;text;;;;NO
+lqt;sdc_bills;3;sdc_knowledge_ts;timestamp without time zone;;;;NO
+lqt;sdc_bills;4;bill_id;text;;;;NO
+lqt;sdc_bills;5;bill_datetimecreate;timestamp without time zone;;;;NO
+lqt;sdc_bills;6;bill_startdatetime;timestamp without time zone;;;;YES
+lqt;sdc_bills;7;bill_enddatetime;timestamp without time zone;;;;YES
+lqt;sdc_bills;8;bill_date;timestamp without time zone;;;;YES
+lqt;sdc_bills;9;paymentduedate;timestamp without time zone;;;;YES
+lqt;sdc_bills;10;bill_status;character varying;10;;;NO
+lqt;sdc_bills;11;bill_category;character varying;50;;;NO
+lqt;sdc_bills;12;productserialnumber;text;;;;YES
+lqt;sdc_bills;13;bill_presentation_media;text;;;;YES
+lqt;sdc_bills;14;billtype;text;;;;YES
+lqt;sdc_bills;15;cba;text;;;;YES
+lqt;sdc_bills;16;cba_ouid;integer;;32;0;YES
+lqt;sdc_bills;17;customer_id;text;;;;NO
+lqt;sdc_bills;18;mba;text;;;;YES
+lqt;sdc_bills;19;mba_ouid;integer;;32;0;YES
+lqt;sdc_bills;20;product_name;text;;;;YES
+lqt;sdc_bills;21;paymentmean_type;text;;;;YES
+lqt;sdc_bills;22;service;character varying;50;;;YES
+lqt;sdc_bills;23;cancellation_date;date;;;;YES
+lqt;sdc_bills;24;consumption;integer;;32;0;YES
+lqt;sdc_bills;25;flag_simulated_meter;text;;;;YES
+lqt;sdc_bills;26;unit_quantity;integer;;32;0;YES
+lqt;sdc_bills;27;unit_gross_amount;integer;;32;0;YES
+lqt;sdc_bills;28;unit_net_amount;integer;;32;0;YES
+lqt;sdc_bills;29;base_eur_wo_discount;numeric;;20;2;YES
+lqt;sdc_bills;30;consumption_eur_wo_discount;numeric;;20;2;YES
+lqt;sdc_bills;31;total_wo_discount;numeric;;20;2;YES
+lqt;sdc_bills;32;advance_payment;numeric;;20;2;YES
+lqt;sdc_bills;33;bank_fees;numeric;;20;2;YES
+lqt;sdc_bills;34;discount_incl_vat;numeric;;20;2;YES
+lqt;sdc_bills;35;dunning_fees;numeric;;20;2;YES
+lqt;sdc_bills;36;total_revenue;numeric;;20;2;YES
+lqt;sdc_bills;37;bill_sum;numeric;;20;2;YES
+lqt;sdc_bills;38;costs_concessionfee;numeric;;20;2;YES
+lqt;sdc_bills;39;costs_specialcustomercontribution;numeric;;20;2;YES
+lqt;sdc_bills;40;costs_nuclearcategoryafee;numeric;;20;2;YES
+lqt;sdc_bills;41;costs_meteringproviderfee;numeric;;20;2;YES
+lqt;sdc_bills;42;costs_eegcontribution;numeric;;20;2;YES
+lqt;sdc_bills;43;costs_billprice;numeric;;20;2;YES
+lqt;sdc_bills;44;costs_electricitytax;numeric;;20;2;YES
+lqt;sdc_bills;45;costs_workprice;numeric;;20;2;YES
+lqt;sdc_bills;46;costs_shutdowncontribution;numeric;;20;2;YES
+lqt;sdc_bills;47;costs_baseprice;numeric;;20;2;YES
+lqt;sdc_bills;48;vat;numeric;;20;2;YES
+lqt;sdc_bills;49;costs_gastax;numeric;;20;2;YES
+lqt;sdc_bills;50;costs_meteringservicefee;numeric;;20;2;YES
+lqt;sdc_bills;51;costs_offshorecontribution;numeric;;20;2;YES
+lqt;sdc_bills;52;area;character varying;8000;;;YES
+lqt;sdc_bills;53;gridoperator_code;character varying;8000;;;YES
+lqt;sdc_bills;54;overpayment;numeric;;20;2;YES
+lqt;sdc_bills;55;manual_bonus_net;numeric;;20;2;YES
+lqt;sdc_bills;56;manual_bonus_gross;numeric;;20;2;YES
+lqt;sdc_bills;57;latest_reading_date;date;;;;YES
+lqt;sdc_bills;58;additional_credit;numeric;;20;2;YES
+lqt;sdc_bills;59;additional_debit;numeric;;20;2;YES
+lqt;sdc_bills;60;cancellation_reason;text;;;;YES
+lqt;sdc_bills;61;balance_sheet_levy;numeric;;20;2;YES
+lqt;sdc_bills;62;conversion_levy;numeric;;20;2;YES
+lqt;sdc_bills;63;gas_storage_levy;numeric;;20;2;YES
+lqt;sdc_bills;64;concession_fee_percentage;numeric;;20;2;YES
+lqt;sdc_bills;65;extraction_fee_per_m3;numeric;;20;2;YES
+lqt;sdc_bills;66;cap_reduction_eur;numeric;;20;2;YES
+lqt;sdc_contract_prices;1;sdc_uuid;character varying;256;;;NO
+lqt;sdc_contract_prices;2;sdc_line_id;text;;;;YES
+lqt;sdc_contract_prices;3;sdc_knowledge_ts;timestamp without time zone;;;;NO
+lqt;sdc_contract_prices;4;product_serial_number;text;;;;YES
+lqt;sdc_contract_prices;5;product_name;text;;;;YES
+lqt;sdc_contract_prices;6;price_start;timestamp without time zone;;;;YES
+lqt;sdc_contract_prices;7;price_end;timestamp without time zone;;;;YES
+lqt;sdc_contract_prices;8;product_type;text;;;;YES
+lqt;sdc_contract_prices;9;priced_amount;character varying;8000;;;YES
+lqt;sdc_contract_prices;10;consumption_zone;character varying;8000;;;YES
+lqt;sdc_contract_prices;11;consumption_zone_lower_bound;integer;;32;0;YES
+lqt;sdc_contract_prices;12;consumption_zone_upper_bound;integer;;32;0;YES
+lqt;sdc_contract_prices;13;net_price;numeric;;20;2;YES
+lqt;sdc_contract_prices;14;gross_price;numeric;;20;2;YES
+lqt;sdc_contract_prices;15;taxrate;integer;;32;0;YES
+lqt;sdc_contract_prices;16;sdc_contracts_line_id;text;;;;YES
+lqt;sdc_contracts;1;sdc_uuid;character varying;255;;;NO
+lqt;sdc_contracts;2;sdc_line_id;text;;;;NO
+lqt;sdc_contracts;3;sdc_knowledge_ts;timestamp without time zone;;;;NO
+lqt;sdc_contracts;4;customer_id;character varying;30;;;YES
+lqt;sdc_contracts;5;product_serial_number;character varying;30;;;YES
+lqt;sdc_contracts;6;service;character varying;30;;;YES
+lqt;sdc_contracts;7;start_date_contract;date;;;;YES
+lqt;sdc_contracts;8;end_date_contract;date;;;;YES
+lqt;sdc_contracts;9;productname;character varying;60;;;YES
+lqt;sdc_contracts;10;start_date_product;date;;;;YES
+lqt;sdc_contracts;11;end_date_product;date;;;;YES
+lqt;sdc_contracts;12;contract_type;character varying;60;;;YES
+lqt;sdc_contracts;13;estimated_annual_consumption_kwh;bigint;;64;0;YES
+lqt;sdc_contracts;14;gross_abschlag_eur;numeric;;20;2;YES
+lqt;sdc_contracts;15;abschlag_freq;character varying;60;;;YES
+lqt;sdc_contracts;16;mba;character varying;30;;;YES
+lqt;sdc_contracts;17;billtype;character varying;60;;;YES
+lqt;sdc_contracts;18;billmedium;character varying;60;;;YES
+lqt;sdc_contracts;19;nextbillingdate;date;;;;YES
+lqt;sdc_contracts;20;billinglock_end;date;;;;YES
+lqt;sdc_contracts;21;paymentlock_credit_end;date;;;;YES
+lqt;sdc_contracts;22;paymentlock_debit_end;date;;;;YES
+lqt;sdc_contracts;23;dunninglock_end;date;;;;YES
+lqt;sdc_contracts;24;dunninglock_reason;character varying;60;;;YES
+lqt;sdc_contracts;25;price_guarantee_until;date;;;;YES
+lqt;sdc_contracts;26;next_price_change_at;date;;;;YES
+lqt;sdc_contracts;27;last_price_change_at;date;;;;YES
+lqt;sdc_contracts;28;consumption_zone;character varying;50;;;YES
+lqt;sdc_contracts;29;net_working_price_ct_per_kwh;numeric;;20;6;YES
+lqt;sdc_contracts;30;net_base_price_eur_per_year;numeric;;20;6;YES
+lqt;sdc_contracts;31;melo;character varying;60;;;YES
+lqt;sdc_contracts;32;malo;character varying;60;;;YES
+lqt;sdc_contracts;33;meter_number;character varying;60;;;YES
+lqt;sdc_contracts;34;gridoperator_code;character varying;60;;;YES
+lqt;sdc_contracts;35;gridoperator_name;character varying;200;;;YES
+lqt;sdc_contracts;36;msb_code;character varying;60;;;YES
+lqt;sdc_contracts;37;grid_confirmation_date;date;;;;YES
+lqt;sdc_contracts;38;deliveryaddress_postcode;character varying;60;;;YES
+lqt;sdc_contracts;39;deliveryaddress_city;character varying;60;;;YES
+lqt;sdc_contracts;40;deliveryaddress_street;character varying;60;;;YES
+lqt;sdc_contracts;41;deliveryaddress_hnr;character varying;60;;;YES
+lqt;sdc_contracts;42;deliveryaddress_additional_info;character varying;60;;;YES
+lqt;sdc_contracts;43;start_date_delivery;date;;;;YES
+lqt;sdc_contracts;44;end_date_delivery;date;;;;YES
+lqt;sdc_contracts;45;contract_status;character varying;30;;;YES
+lqt;sdc_contracts;46;area;character varying;60;;;YES
+lqt;sdc_contracts;47;next_renewal_date;date;;;;YES
+lqt;sdc_contracts;48;co_holder_id;character varying;60;;;YES
+lqt;sdc_customer_payments;1;sdc_uuid;character varying;255;;;NO
+lqt;sdc_customer_payments;3;sdc_knowledge_ts;timestamp without time zone;;;;NO
+lqt;sdc_customer_payments;4;payment_direction;text;;;;NO
+lqt;sdc_customer_payments;5;payment_process;text;;;;NO
+lqt;sdc_customer_payments;6;mba;text;;;;YES
+lqt;sdc_customer_payments;7;iban_credit_card;text;;;;YES
+lqt;sdc_customer_payments;8;payment_created_at;timestamp without time zone;;;;NO
+lqt;sdc_customer_payments;9;payment_date;date;;;;NO
+lqt;sdc_customer_payments;10;payment_status;text;;;;NO
+lqt;sdc_customer_payments;11;amount_eur;numeric;;20;2;NO
+lqt;sdc_customer_payments;12;transaction_reference;text;;;;NO
+lqt;sdc_customer_payments;13;payment_file_reference;text;;;;YES
+lqt;sdc_customer_payments;14;payment_file_created_at;timestamp without time zone;;;;YES
+lqt;sdc_customer_payments;15;payment_origin;text;;;;YES
+lqt;sdc_customer_payments;16;manual_action_by;text;;;;YES
+lqt;sdc_customer_payments;17;debit_approval_1;text;;;;YES
+lqt;sdc_customer_payments;18;debit_approval_2;text;;;;YES
+lqt;sdc_customer_payments;19;debit_approval_1_date;date;;;;YES
+lqt;sdc_customer_payments;20;debit_approval_2_date;date;;;;YES
+lqt;sdc_customer_payments;21;reject_reason;text;;;;YES
+lqt;sdc_customer_payments;22;customer_id;text;;;;YES
+lqt;sdc_customer_payments;23;external_reference;text;;;;YES
+lqt;sdc_customer_payments;24;waiting_acknowledgement;character varying;50;;;YES
+lqt;sdc_customer_payments;25;last_status_change_date;timestamp without time zone;;;;YES
+lqt;sdc_customers;1;sdc_uuid;character varying;255;;;NO
+lqt;sdc_customers;2;sdc_line_id;text;;;;NO
+lqt;sdc_customers;3;sdc_knowledge_ts;timestamp without time zone;;;;NO
+lqt;sdc_customers;4;customer_id;text;;;;NO
+lqt;sdc_customers;5;givenname;text;;;;YES
+lqt;sdc_customers;6;familyname;text;;;;YES
+lqt;sdc_customers;7;birthdate;date;;;;YES
+lqt;sdc_customers;8;gender;text;;;;YES
+lqt;sdc_customers;9;salutation;text;;;;YES
+lqt;sdc_customers;10;billing_postcode;text;;;;YES
+lqt;sdc_customers;11;billing_city;text;;;;YES
+lqt;sdc_customers;12;billing_street;text;;;;YES
+lqt;sdc_customers;13;billing_hnr;text;;;;YES
+lqt;sdc_customers;14;mobile_number;text;;;;YES
+lqt;sdc_customers;15;home_number;text;;;;YES
+lqt;sdc_customers;16;mail_contact_medium;text;;;;YES
+lqt;sdc_customers;17;mail_customer_portal;text;;;;YES
+lqt;sdc_customers;18;opt_in;text;;;;YES
+lqt;sdc_customers;19;opt_in_marketresearch;text;;;;YES
+lqt;sdc_customers;20;opt_in_phone;text;;;;YES
+lqt;sdc_customers;21;opt_in_email;text;;;;YES
+lqt;sdc_customers;22;opt_in_post;text;;;;YES
+lqt;sdc_customers;23;direct_debit_mandate;character varying;3;;;YES
+lqt;sdc_customers;24;customer_account;text;;;;YES
+lqt;sdc_customers;25;customer_since;date;;;;YES
+lqt;sdc_customers;26;cp_last_login;date;;;;YES
+lqt;sdc_customers;27;landlord_contract;text;;;;YES
+lqt;sdc_customers;28;active_contracts;integer;;32;0;YES
+lqt;sdc_customers;29;terminated_contracts;integer;;32;0;YES
+lqt;sdc_customers;30;billing_postbox;text;;;;YES
+lqt;sdc_customers;31;billing_adresszusatz;text;;;;YES
+lqt;sdc_customers;32;billing_per_address;text;;;;YES
+lqt;sdc_customers;33;tmds_ownerid;text;;;;YES
+lqt;sdc_customers;34;tmds_customertype;text;;;;YES
+lqt;sdc_customers;35;customer_role;character varying;30;;;NO
+lqt;sdc_customers;36;opt_in_profiling;text;;;;YES
+lqt;sdc_gims_invoices;1;sdc_uuid;character varying;255;;;NO
+lqt;sdc_gims_invoices;2;sdc_line_id;character varying;;;;YES
+lqt;sdc_gims_invoices;3;sdc_knowledge_ts;timestamp without time zone;;;;YES
+lqt;sdc_gims_invoices;4;invoice_id;character varying;;;;YES
+lqt;sdc_gims_invoices;5;selbstausgestellt;boolean;;;;YES
+lqt;sdc_gims_invoices;6;invoice_type;character varying;;;;YES
+lqt;sdc_gims_invoices;7;reverse_charge;boolean;;;;YES
+lqt;sdc_gims_invoices;8;invoice_date;date;;;;YES
+lqt;sdc_gims_invoices;9;invoice_due_date;date;;;;YES
+lqt;sdc_gims_invoices;10;invoice_received_at;timestamp without time zone;;;;YES
+lqt;sdc_gims_invoices;11;service;character varying;;;;YES
+lqt;sdc_gims_invoices;12;migrated;character varying;;;;YES
+lqt;sdc_gims_invoices;13;message_id;character varying;;;;YES
+lqt;sdc_gims_invoices;14;cancellation;character varying;;;;YES
+lqt;sdc_gims_invoices;15;cancelled_invoice_id;character varying;;;;YES
+lqt;sdc_gims_invoices;16;cancelled_invoice_date;date;;;;YES
+lqt;sdc_gims_invoices;17;malo;character varying;;;;YES
+lqt;sdc_gims_invoices;18;delivery_address_street;character varying;;;;YES
+lqt;sdc_gims_invoices;19;delivery_address_number;character varying;;;;YES
+lqt;sdc_gims_invoices;20;delivery_address_postcode;character varying;;;;YES
+lqt;sdc_gims_invoices;21;delivery_address_city;character varying;;;;YES
+lqt;sdc_gims_invoices;22;grid_operator_mpid;character varying;;;;YES
+lqt;sdc_gims_invoices;23;grid_operator_name;character varying;;;;YES
+lqt;sdc_gims_invoices;24;period_start;date;;;;YES
+lqt;sdc_gims_invoices;25;period_end;date;;;;YES
+lqt;sdc_gims_invoices;26;quantity;integer;;32;0;YES
+lqt;sdc_gims_invoices;27;quantity_unit;character varying;;;;YES
+lqt;sdc_gims_invoices;28;quantity_consumed;integer;;32;0;YES
+lqt;sdc_gims_invoices;29;memi_balanced_quantity;integer;;32;0;YES
+lqt;sdc_gims_invoices;30;invoice_amount_gross_eur;numeric;;20;2;YES
+lqt;sdc_gims_invoices;31;invoice_amount_net_eur;numeric;;20;2;YES
+lqt;sdc_gims_invoices;32;invoice_amount_vat_eur;numeric;;20;2;YES
+lqt;sdc_gims_invoices;33;prepaid_amount_eur;numeric;;20;2;YES
+lqt;sdc_gims_invoices;34;prepaid_amount_migrated_eur;numeric;;20;2;YES
+lqt;sdc_gims_invoices;35;prepaid_tax_amount_eur;numeric;;20;2;YES
+lqt;sdc_gims_invoices;36;invoice_amount_due_eur;numeric;;20;2;YES
+lqt;sdc_gims_invoices;37;validation_result;character varying;;;;YES
+lqt;sdc_gims_invoices;38;validation_at;timestamp without time zone;;;;YES
+lqt;sdc_gims_invoices;39;validation_failure_codes;text;;;;YES
+lqt;sdc_gims_invoices;40;validation_failure_descr;text;;;;YES
+lqt;sdc_gims_invoices;41;validation_tech_errors;text;;;;YES
+lqt;sdc_gims_invoices;42;man_decision_status;character varying;;;;YES
+lqt;sdc_gims_invoices;43;man_decision_at;timestamp without time zone;;;;YES
+lqt;sdc_gims_invoices;44;man_decision_descr;text;;;;YES
+lqt;sdc_gims_invoices;45;man_decision_failure_codes;text;;;;YES
+lqt;sdc_gims_invoices;46;remadv_id;character varying;;;;YES
+lqt;sdc_gims_invoices;47;remadv_type;character varying;;;;YES
+lqt;sdc_gims_invoices;48;remadv_sent_at;timestamp without time zone;;;;YES
+lqt;sdc_gims_invoices;49;abs_settled_by;character varying;;;;YES
+lqt;sdc_gims_invoices;50;abs_settled_at;timestamp without time zone;;;;YES
+lqt;sdc_gims_invoices;51;invoice_note;text;;;;YES
+lqt;sdc_gims_invoices;52;invoice_execution_date;timestamp without time zone;;;;YES
+lqt;sdc_gims_invoices;53;artikelnr_mehrmenge;character varying;;;;YES
+lqt;sdc_gims_invoices;54;invoice_status;character varying;;;;YES
+lqt;sdc_gims_invoices;55;preise_des_netzbetreibers;character varying;;;;YES
+lqt;sdc_signups;1;sdc_uuid;uuid;;;;NO
+lqt;sdc_signups;2;sdc_line_id;text;;;;NO
+lqt;sdc_signups;3;sdc_knowledge_ts;timestamp without time zone;;;;YES
+lqt;sdc_signups;4;service;character varying;10;;;YES
+lqt;sdc_signups;5;product_name;text;;;;YES
+lqt;sdc_signups;6;product_serial_number;text;;;;YES
+lqt;sdc_signups;7;customer_id;text;;;;YES
+lqt;sdc_signups;8;product_order_date;date;;;;YES
+lqt;sdc_signups;9;start_date_requested;date;;;;YES
+lqt;sdc_signups;10;delivery_postcode;character varying;5;;;YES
+lqt;sdc_signups;11;delivery_city;text;;;;YES
+lqt;sdc_signups;12;signup_source;text;;;;YES
+lqt;sdc_signups;13;signup_process;text;;;;YES
+lqt;sdc_signups;14;signup_device;text;;;;YES
+lqt;sdc_signups;15;vendor_id;text;;;;YES
+lqt;sdc_signups;16;vendor_order_id;text;;;;YES
+lqt;sdc_signups;17;tracking_id;text;;;;YES
+lqt;sdc_signups;18;googleanalytics_content;text;;;;YES
+lqt;sdc_signups;19;googleanalytics_medium;text;;;;YES
+lqt;sdc_signups;20;googleanalytics_source;text;;;;YES
+lqt;sdc_signups;21;googleanalytics_term;text;;;;YES
+lqt;sdc_signups;22;googleanalytics_campaign;text;;;;YES
+lqt;sdc_signups;23;estimated_consumption_signup;numeric;;20;2;YES
+lqt;sdc_signups;24;monthly_payment;numeric;;10;2;YES
+lqt;sdc_signups;25;bonus_amount;numeric;;10;2;YES
+lqt;sdc_signups;26;previous_supplier;text;;;;YES
+lqt;sdc_signups;27;grid_operator;text;;;;YES
+lqt;sdc_signups;28;area;text;;;;YES
+lqt;sdc_signups;29;mba;text;;;;YES
+lqt;sdc_signups;30;signup_by;text;;;;YES
+lqt;sdc_signups;31;parent_vendor_id;text;;;;YES
+lqt;sdc_signups;32;promocode_type;character varying;100;;;YES
+lqt;sdc_signups;33;promocode_description;text;;;;YES
+lqt;sdc_signups;34;promocode_name;character varying;100;;;YES
+lqt;sdc_signups;35;promocode_code;character varying;100;;;YES
+lqt;sdc_signups;36;promocode_amount;integer;;32;0;YES
+lqt;sdc_signups;37;tracking_id_new;text;;;;YES
+lqt;sdc_signups;38;signup_storage_id;text;;;;YES
+lqt;transaction_item;1;id;uuid;;;;YES
+lqt;transaction_item;2;posting_id;uuid;;;;YES
+lqt;transaction_item;3;account_id;uuid;;;;YES
+lqt;transaction_item;4;value_date;timestamp with time zone;;;;YES
+lqt;transaction_item;5;amount;numeric;;;;YES
+lqt;transaction_item;6;base_amount;numeric;;;;YES
+lqt;transaction_item;7;meta_data;character varying;;;;YES
+lqt;transaction_item;8;created_at;timestamp with time zone;;;;YES
+lqt;unassigned_bookings;1;id;integer;;32;0;NO
+lqt;unassigned_bookings;2;created_at;timestamp with time zone;;;;NO
+lqt;unassigned_bookings;3;amount;integer;;32;0;NO
+lqt;unassigned_bookings;4;servicer_reference;text;;;;NO
+lqt;unassigned_bookings;5;comment;text;;;;YES
+lqt;unassigned_bookings;6;debitor_name;text;;;;NO
+lqt;unassigned_bookings;7;debitor_iban;character varying;34;;;NO
+lqt;unassigned_bookings;8;debitor_bic;character varying;11;;;NO
+lqt;unassigned_bookings;9;endtoend_id;text;;;;YES
+lqt;unassigned_bookings;10;tax_id;text;;;;YES
+lqt;unassigned_bookings;11;booking_date;date;;;;NO
+lqt;unassigned_bookings;12;value_date;date;;;;NO
+lqt;unassigned_bookings;13;assigned;boolean;;;;YES
+lqt;unassigned_bookings;14;assigned_at;timestamp with time zone;;;;YES
