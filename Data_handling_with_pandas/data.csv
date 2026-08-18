@@ -1,4 +1,4 @@
-"table_schema";"table_name";"ordinal_position";"column_name";"data_type";"character_maximum_length";"numeric_precision";"numeric_scale";"is_nullable"
+table_schema;table_name;ordinal_position;column_name;data_type;character_maximum_length;numeric_precision;numeric_scale;is_nullable
 dm_erap;contract_payment;1;contract_number;character varying;30;;;NO
 dm_erap;contract_payment;2;payment_mean_id;bigint;;64;0;YES
 dm_erap;lqt_customers;1;id;character varying;10;;;NO
